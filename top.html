@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body.top-nav {
+            display: flex;
+            align-items: center;
+            background-color: #ffffff;
+            margin: 0;
+            padding: 0 24px;
+            height: 100%;
+            border-bottom: 2px solid #e5a167;
+        }
+        .college-header {
+            display: flex;
+            align-items: center;
+            margin-right: auto;
+        }
+        /*College ka logo*/
+        .college-logo {
+            width: 60px;
+            height: 60px;
+            margin-right: 15px;
+        }
+        /* college text arragement*/
+        .college-info {
+            display: flex;
+            flex-direction: column;
+        }
+        .college-name-hindi {
+            font-size: 14px;
+            color: #8B4513;
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+        .college-name-english {
+            font-size: 18px;
+            color: #DC143C;
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+        .college-subtitle {
+            font-size: 11px;
+            color: #666;
+        }
+        .right-logos {
+            display: flex;
+            align-items: center;
+            margin-right: 20px;
+        }
+        .right-logos img {
+            width: 40px;
+            height: 40px;
+            margin-left: 10px;
+        }
+        /*gap b/w college logo,college info,logos,ports*/
+        nav {
+            display: flex;
+            gap: 0px;
+        }
+        /*Different pot home,login,registration,cart,etc..*/
+        nav a {
+            text-decoration: none;
+            color: #202020;
+            font-weight: bold;
+            padding: 8px 16px;
+            transition: background 0.2s, color 0.2s;
+            border-radius: 4px;
+        }
+        nav a:hover {
+            background: #e5a167;
+            color: #fff;
+        }
+        .website-name {
+            font-weight: italic;
+            margin-left: 50px;
+        }
+    </style>
+</head>
+<body class="top-nav">
+    <div class="college-header">
+        <img src="images\Logos.jfif" alt="College Logo" class="college-logo">
+        <div class="college-info">
+            <div class="college-name-hindi">लोकमाता देवी अहिल्या बाई होलकर, राजकीय इंजीनियरिंग कॉलेज, मैनपुरी</div>
+            <div class="college-name-english">LOKMATA DEVI AHILYA BAI HOLKAR, RAJKIYA ENGINEERING COLLEGE, MAINPURI</div>
+            <div class="college-subtitle">An AICTE approved Government Engineering College affiliated to Dr. A. P. J. Abdul Kalam Technical University, Lucknow, U.P., India</div>
+        </div>
+    </div>
+    
+    <div class="right-logos">
+        <img src="images\AKTU.png" alt="University Logo" style="width: 35px; height: 35px;">
+        <img src="images\makeinindia.jfif" alt="Make in India" style="width: 50px; height: 30px;">
+    </div>
+    
+    <nav>
+        <a href="right.html" target="rightFrame">Home</a>
+        <a href="login.html" target="rightFrame">Login</a>
+        <a href="Registration.html" target="rightFrame">Registration</a>
+        <a href="catalogue.html" target="rightFrame">Catalogue</a>
+        <a href="cart.html" target="rightFrame">Cart</a>
+    </nav>
+    <div class="website-name">📚Online Book Portal</div>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 20px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        .catalogue-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .catalogue-item {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+            padding: 16px;
+            display: flex;
+            align-items: center;
+            transition: background-color 0.3s;
+        }
+
+        .catalogue-item:hover {
+            background-color: greenyellow;
+        }
+
+        .icon {
+            width: 80px;
+            height: 80px;
+            margin-right: 20px;
+        }
+
+        .catalogue-link {
+            text-decoration: none;
+            color: #333;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <h2>CATALOGUE</h2>
+    <div class="catalogue-grid">
+        <div class="catalogue-item">
+            <a href="catalogue_cse.html" target="rightFrame" class="catalogue-link">
+                <img src="images/cse.gif" alt="CSE Icon" class="icon"> CSE/IT Books
+            </a>
+        </div>
+        <div class="catalogue-item">
+            <a href="catalogue_mech.html" target="rightFrame" class="catalogue-link">
+                <img src="images/mech.gif" alt="Mechanical Icon" class="icon"> MECHANICAL ENGINEERING Books
+            </a>
+        </div>
+        <div class="catalogue-item">
+            <a href="catalogue_ee.html" target="rightFrame" class="catalogue-link">
+                <img src="images/eee.gif" alt="EEE Icon" class="icon"> ELECTRICAL & ELECTRONICS ENGINEERING Books
+            </a>
+        </div>
+        <div class="catalogue-item">
+            <a href="catalogue_civil.html" target="rightFrame" class="catalogue-link">
+                <img src="images/civil.gif" alt="Civil Icon" class="icon"> CIVIL ENGINEERING Books
+            </a>
+        </div>
+    </div>
+</body>
+</html>
